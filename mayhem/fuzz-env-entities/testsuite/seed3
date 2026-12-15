@@ -1,0 +1,1 @@
+service{service.name=app1};invalid{syntax;service{service.name=app2}

@@ -1,0 +1,9 @@
+project: savantenvs/opentelemetry-cpp
+target: fuzz-otlp-env
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-otlp-env/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_otlp_env
+    libfuzzer: true
+    timeout: 10

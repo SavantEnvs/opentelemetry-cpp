@@ -1,0 +1,9 @@
+project: savantenvs/opentelemetry-cpp
+target: fuzz-resource-env
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-resource-env/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_resource_env
+    libfuzzer: true
+    timeout: 10

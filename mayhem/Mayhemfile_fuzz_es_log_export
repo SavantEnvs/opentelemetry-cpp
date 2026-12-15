@@ -1,0 +1,9 @@
+project: savantenvs/opentelemetry-cpp
+target: fuzz-es-log-export
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-es-log-export/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_es_log_export
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/opentelemetry-cpp
+target: fuzz-trace-context
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-trace-context/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_trace_context
+    libfuzzer: true
+    timeout: 10

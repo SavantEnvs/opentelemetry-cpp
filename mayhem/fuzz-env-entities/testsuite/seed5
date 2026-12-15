@@ -1,0 +1,1 @@
+;service{service.name=app1};;host{host.id=host-123};

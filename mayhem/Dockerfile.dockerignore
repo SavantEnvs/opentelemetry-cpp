@@ -1,0 +1,6 @@
+# Build context for mayhem/Dockerfile: the FULL repo incl. .git (the grader uses history);
+# only local build outputs are dropped.
+mayhem/build-fuzz/
+mayhem/build-tests/
+mayhem/out/
+ctrf-report.json

@@ -1,0 +1,8 @@
+api-key=secret,tenant=acme%20corp
+authorization=Bearer%20abc
+10000
+2500
+http://collector:4318
+https://collector:4318/v1/traces
+true
+gzip

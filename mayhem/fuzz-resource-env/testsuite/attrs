@@ -1,0 +1,2 @@
+service.name=checkout,deployment.environment=prod,k8s.pod.name=pod%2D1
+my-service
